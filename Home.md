@@ -5,7 +5,7 @@ Here you can find information regarding CTAG audio cards (FACE and BEAST) in com
 ## Getting Started
 
 ### SD card image
-A ready-to-use Debian based **SD card** image can be found [here](https://drive.google.com/file/d/0B2goLqs_HZ3QSkZMSV8xUmY0QUk/view?usp=sharing). The image includes evaluation tools, JACK, SuperCollider and other useful tools.
+A ready-to-use Debian based **SD card** image can be found [here](https://github.com/ctag-fh-kiel/bela-ctag/releases/download/v0.1/ctag_bone_debian_v0.1.img.xz). The image includes evaluation tools, JACK, SuperCollider and other useful tools.
 
 Instructions how to flash the image to a SD card can be found in the [BeagleBoard Wiki](http://beagleboard.org/getting-started).
 
