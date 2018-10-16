@@ -24,7 +24,7 @@ Scripts are provided to reset audio codec(s) and correctly load required drivers
 
 or
 
-`sudo load-ctag-beast-16ch-drivers.sh`
+`sudo ./load-ctag-beast-16ch-drivers.sh`
 
 depending on your audio capes.
 
